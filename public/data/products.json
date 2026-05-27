@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "name": "Topper 1979/1980",
+    "description": "Camiseta marca Topper del año 1979/1980 talle: XL",
+    "price": 150000,
+    "image": "/img/1979.1980.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Camiseta Alternativa 1985/1986",
+    "description": "Camiseta del año 1985/1986 talle: L",
+    "price": 120000,
+    "image": "/img/1985.1986.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Camiseta Alternativa 1987/1988",
+    "description": "Camiseta del año 1985/1986 talle: XL",
+    "price": 100000,
+    "image": "/img/1987.1988.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Camiseta Taiyo 1988/1989",
+    "description":"Camiseta del año 1985/1986 Talle: XL",
+    "price": 180000,
+    "image": "/img/1988-1989.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Camiseta Penalty 1994/1995",
+    "description":"Camiseta marca Penalty del año 1994/1995 talle: L",
+    "price": 150000,
+    "image": "/img/1994.1995.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Camiseta Penalty 1995/1996",
+    "description": "Camiseta marca Penalty del año 1995/1996 talle: M",
+    "price": 120000,
+    "image": "/img/1995.1996.jpg"
+
+  },
+
+    {
+    "id": 7,
+    "name": "Camiseta Envion 1999/2000",
+    "description": "Camiseta marca Envion del año 1999/2000 talle: L",
+    "price": 100000,
+    "image": "/img/1999.2000.jpg"
+  },
+
+    {
+    "id": 8,
+    "name": "Camiseta Marca Mitre 2005/2006 aniversario ",
+    "description":"Camiseta Marca Mitre Del año 2005/2006 aniversario talle: M",
+    "price": 190000,
+    "image": "/img/2005.2006.jpg"
+  },
+
+    {
+    "id": 9,
+    "name": "Camiseta Mitre 2006/2007",
+    "description": "Camiseta marca mitre del año 2006/2007 talle: L",
+    "price": 140000,
+    "image": "/img/2006.2007.jpg"
+  }
+]
