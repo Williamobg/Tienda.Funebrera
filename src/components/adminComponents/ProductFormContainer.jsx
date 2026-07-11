@@ -3,8 +3,8 @@ import "./ProductFormContainer.css";
 import { useState } from "react";
 import { ProductFormUI } from "./ProductFormUI";
 import { validateProduct } from "../../utils/validateProducts";
-import { uploadImage } from "../../services/uploadImages";
-import { createProduct } from "../../services/productsServices";
+import { uploadImage } from "../../Services/uploadImages";
+import { createProduct } from "../../Services/productsServices";
 
 export const ProductFormContainer = () => {
   const navigate = useNavigate();

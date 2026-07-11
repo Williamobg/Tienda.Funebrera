@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-import { getProducts } from "../../services/productsServices";
+import { getProducts } from "../../Services/productsServices";
 import { ItemList } from "../ItemList/ItemList";
 
 export const ItemListContainer = () => {
