@@ -16,14 +16,14 @@
   {
     "id": 3,
     "name": "Camiseta Alternativa 1987/1988",
-    "description": "Camiseta del año 1985/1986 talle: XL",
+    "description": "Camiseta del año 1987/1988 talle: XL",
     "price": 100000,
     "image": "/img/1987.1988.jpg"
   },
   {
     "id": 4,
     "name": "Camiseta Taiyo 1988/1989",
-    "description":"Camiseta del año 1985/1986 Talle: XL",
+    "description":"Camiseta del año 1988/1989 Talle: XL",
     "price": 180000,
     "image": "/img/1988-1989.jpg"
   },
