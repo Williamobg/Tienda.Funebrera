@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { ItemDetail } from "../ItemDetail/ItemDetail";
-import { getProductById } from "../../services/productsServices";
+import { getProductById } from "../../Services/productsServices";
 
 export const ItemDetailContainer = () => {
   const { id } = useParams();

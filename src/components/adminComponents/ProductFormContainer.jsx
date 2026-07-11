@@ -3,7 +3,7 @@ import "./ProductFormContainer.css";
 import { useState } from "react";
 import { ProductFormUI } from "./ProductFormUI";
 import { validateProduct } from "../../utils/validateProducts";
-import { uploadImage } from "../../Services/uploadImages";
+import { uploadImage } from "../../Services/UploadImages";
 import { createProduct } from "../../Services/productsServices";
 
 export const ProductFormContainer = () => {
